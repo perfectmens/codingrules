@@ -1,0 +1,20 @@
+---
+description: Shared coding standards for this SaaS project. Apply to all coding tasks and load category rules as needed.
+alwaysApply: true
+---
+
+# Coding Rules
+
+Read the repository-root AGENTS.md before making changes. It contains the mandatory operating loop, quality bar, security rules, definition of done, and links to detailed category rules.
+
+Load only the applicable documents under rules/:
+- UI and visual work: 03-visual-ui-design, 04-design-systems, 05-interaction-motion, 06-navigation-responsive, 07-accessibility, 08-forms-feedback-states.
+- UX/product work: 01-product-ux-research and 02-ux-psychology.
+- Frontend work: 09-frontend-engineering, plus applicable UI rules.
+- API/backend work: 10-api-design, 11-backend-data-architecture, 12-security-privacy, 14-performance-reliability, 13-testing-qa.
+- Release/operations work: 13-testing-qa and 15-observability-devops-release.
+- Multi-agent work: 16-multi-agent-workflow.
+- AI product work: 17-ai-product-ux.
+- Dashboards/charts: 18-data-visualization.
+
+Do not apply optional visual or motion effects indiscriminately. Prioritize user outcomes, accessibility, security, maintainability, and verified behavior. Report what was actually tested and disclose what was not.
