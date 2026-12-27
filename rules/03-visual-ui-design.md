@@ -44,8 +44,43 @@ Create clear, coherent, distinctive interfaces with a strong visual hierarchy. V
 
 ## Color and surface
 
-- Define semantic color roles: background, surface, elevated surface, text, muted text, border, primary, secondary, success, warning, danger, and focus.
-- Use color consistently and verify contrast in light and dark themes.
+### Start with a restrained palette
+
+Use the 60–30–10 principle as a visual-balance heuristic, not a rigid pixel or area calculation:
+
+- **About 60% — background:** the quiet base that lets content breathe. Prefer neutral, low-chroma backgrounds such as `#FFFFFF` or `#FAFAFA` in light themes and `#121212` or `#0F0F10` in dark themes. Avoid saturated page-wide backgrounds unless the product concept clearly requires them.
+- **About 30% — surfaces:** cards, navigation, inputs, grouped sections, and other layers. Derive these from the background family with a subtle lightness shift rather than introducing unrelated hues by default. For example, a light theme might use background `#FFFFFF`, surface `#F5F5F5`, and border `#E5E5E5`; a dark theme might use background `#121212`, surface `#1E1E1E`, and border `#2A2A2A`.
+- **About 10% — action and emphasis:** reserve the strongest brand color for the most important interactive or selected elements, such as the primary action, active navigation, and key links. It should guide attention rather than decorate every component.
+
+The proportions describe perceived visual weight, not a requirement that exactly 60%, 30%, and 10% of screen pixels use those colors. Content, imagery, charts, status indicators, and platform conventions may justify exceptions.
+
+### Build semantic tokens
+
+- Start with a small set of theme tokens for background, surface, text, muted text, border, and brand/action. Add tokens when a real interface need appears; do not force every element into one of five colors.
+- Keep semantic status colors—success, warning, danger, and informational—distinct from the brand/action color. Use them only when the status is meaningful and pair color with text, icons, or other non-color cues.
+- Define tokens by role rather than hard-coding hex values throughout components. Components should consume semantic tokens so themes can evolve consistently.
+- Use a coherent neutral family for backgrounds and surfaces. A subtle tint may be appropriate for a brand or product context, but avoid mixing unrelated hues without a clear system.
+- In dark themes, do not simply invert light-theme colors. Tune surface steps, text contrast, borders, overlays, and elevation for dark backgrounds.
+- Verify text, controls, focus indicators, disabled states, and meaningful graphical objects against applicable contrast requirements in every theme.
+
+### Control emphasis
+
+- Give each screen a clear primary action. Secondary actions should be visually quieter; destructive actions should use an appropriate semantic treatment.
+- Do not apply the brand color to every heading, icon, badge, chart, border, and decorative element. Repeated emphasis weakens hierarchy.
+- Use neutral treatments for most icons and headings unless color conveys a real state or category.
+- In charts and data visualizations, use a deliberate categorical or sequential palette where multiple series need to be distinguished; do not force all data into the single action color.
+- Avoid relying on color alone to communicate clickability, selection, status, or importance.
+
+### The squint test
+
+- Inspect the interface zoomed out (for example, around 25%) or briefly squint at it.
+- Ask what attracts attention first. Ideally, the primary action or the screen's most important content should lead.
+- If several unrelated elements compete, reduce the number or intensity of accent treatments.
+- If nothing stands out, strengthen the primary action's hierarchy using contrast, size, placement, or spacing—not color saturation alone.
+- Repeat the check in light and dark themes and at realistic mobile and desktop sizes.
+
+### Effects and depth
+
 - Use gradients, gradient mesh, ambient light, and radial glows sparingly to support depth or brand identity.
 - Use soft shadows to communicate elevation, not as decoration on every element.
 - Layered glass or glassmorphism is appropriate only when the background remains sufficiently quiet and text contrast remains accessible. Provide a solid-surface fallback.
