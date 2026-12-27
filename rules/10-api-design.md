@@ -90,6 +90,15 @@ Use one predictable error envelope across endpoints. A recommended shape is:
 - Do not cache personalized or sensitive responses in shared caches unless the cache key and directives are proven safe.
 - Use validators consistently and document conditional update behavior.
 
+## API gateway and request conventions
+
+- Add an API gateway when centralized routing, authentication enforcement, rate limiting, request shaping, observability, or version routing materially reduces duplication across services.
+- Keep business authorization and domain validation in the owning service; a gateway is not a replacement for resource-level checks.
+- Avoid introducing a gateway for a small single-service product without a concrete need.
+- Keep API requests stateless where the API architecture permits; do not depend on hidden server memory for request correctness.
+- Define accepted content types, response formats, date/time formats, identifier formats, and request size limits.
+- Use request/correlation IDs consistently across gateway, service, job, and logs.
+
 ## Webhooks and asynchronous jobs
 
 - Sign webhooks and verify signatures with timing-safe comparison.
@@ -107,6 +116,14 @@ Use one predictable error envelope across endpoints. A recommended shape is:
 - Validate implementation against the contract in CI when practical.
 - Treat the spec as a maintained contract, not a one-time generated artifact.
 - Update client types or SDKs when the contract changes.
+
+## Additional API quality practices
+
+- Define request size limits and timeouts to protect service capacity.
+- Use consistent date/time, currency, identifier, and enum representations.
+- Separate transport-level errors from domain-level outcomes.
+- Avoid leaking whether a sensitive resource exists when the security model requires uniform responses.
+- Document ordering and consistency guarantees for collection and event APIs.
 
 ## API design review checklist
 
