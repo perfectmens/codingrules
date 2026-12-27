@@ -38,6 +38,7 @@ These are **decision rules**, not a requirement to apply every visual effect or 
 | Multi-agent workflow | [16-multi-agent-workflow.md](rules/16-multi-agent-workflow.md) | Claude Code, Codex, Cursor and parallel agents |
 | AI product UX | [17-ai-product-ux.md](rules/17-ai-product-ux.md) | Chat, copilots, agents and AI features |
 | Data visualization | [18-data-visualization.md](rules/18-data-visualization.md) | Dashboards, charts, tables and analytics |
+| GitHub repository operations | [19-github-repository-operations.md](rules/19-github-repository-operations.md) | Issues, PRs, reviews, GitHub Actions, security, releases and agent permissions |
 
 ## Templates
 
