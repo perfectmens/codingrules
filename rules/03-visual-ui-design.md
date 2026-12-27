@@ -23,6 +23,14 @@ Create clear, coherent, distinctive interfaces with a strong visual hierarchy. V
 - Do not rely on color alone to signal state or importance.
 - Maintain sufficient contrast for text, controls, and focus indicators.
 
+## Affordance and signifiers
+
+- Make interactive elements look and behave interactively. Buttons, links, fields, sliders, and draggable elements need visible cues.
+- Do not make static decoration look like a control.
+- Use labels, icons, focus states, hover states, cursor changes, and placement as supporting signifiers; never rely on hover or cursor alone.
+- Make disabled, selected, expanded, pressed, and destructive states distinguishable.
+- For unfamiliar interactions, show a concise hint or visible affordance rather than expecting users to discover a hidden gesture.
+
 ## Typography
 
 - Define a type scale with named roles: display, page title, section title, body, label, caption, and code.
